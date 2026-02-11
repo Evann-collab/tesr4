@@ -1,0 +1,133 @@
+/* ===== إعدادات عامة ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #ff3399);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* لمنع أي تمرير غير مرغوب */
+}
+
+/* ===== التغليف ===== */
+.chat-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column; /* مهم للكيبورد */
+  justify-content: flex-end; /* صندوق الإدخال دائمًا أسفل */
+  overflow: hidden;
+}
+
+/* ===== صندوق الدردشة بالكامل ===== */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 480px; /* لمحاكاة حجم الهاتف */
+  background-color: #1c1c1c;
+  flex: 1 1 auto;
+}
+
+/* ===== رأس الدردشة ===== */
+.chat-header {
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff;
+  font-size: 20px;
+  background-color: #ff3399;
+  flex-shrink: 0;
+}
+
+/* ===== صندوق المحادثة ===== */
+#chat {
+  flex: 1 1 auto; /* يملأ المساحة المتاحة */
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#chat p {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 15px;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+#chat p.user {
+  background-color: #ff66cc;
+  color: #000;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+#chat p.bot {
+  background-color: #333;
+  color: #fff;
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+}
+
+/* ===== حقل الإدخال ===== */
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background-color: #222;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  background-color: #333;
+  color: #fff;
+}
+
+.chat-input input:focus {
+  background-color: #444;
+}
+
+/* ===== زر الإرسال ===== */
+.chat-input button {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  border: none;
+  background-color: #ff3399;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 22px; /* مناسب للرمز */
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+/* تأثير عند المرور */
+.chat-input button:hover {
+  background-color: #ff4da6;
+  transform: scale(1.1);
+}
+
+/* تأثير عند الضغط */
+.chat-input button:active {
+  background-color: #e62e8b;
+  transform: scale(0.95);
+}

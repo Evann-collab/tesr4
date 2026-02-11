@@ -1,0 +1,118 @@
+/* ===== إعدادات عامة ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #ff3399);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== تغليف صفحة التسجيل ===== */
+.login-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+/* ===== صندوق تسجيل الدخول ===== */
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  background-color: #1c1c1c;
+  padding: 25px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 51, 153, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== عنوان الصفحة ===== */
+.login-container h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* ===== المجموعات المدخلة ===== */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  color: #ff66cc;
+  font-size: 14px;
+}
+
+.input-group input,
+.input-group select {
+  padding: 12px 14px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background-color: #333;
+  color: #fff;
+  width: 100%;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  background-color: #444;
+}
+
+/* ===== زر تسجيل الدخول ===== */
+.login-container button {
+  padding: 14px;
+  border-radius: 15px;
+  border: none;
+  background-color: #ff3399;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.login-container button:hover {
+  background-color: #ff4da6;
+  transform: scale(1.03);
+}
+
+.login-container button:active {
+  background-color: #e62e8b;
+  transform: scale(0.97);
+}
+
+/* ===== responsive للهواتف ===== */
+@media (max-width: 480px) {
+  .login-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .login-container h2 {
+    font-size: 22px;
+  }
+
+  .input-group input,
+  .input-group select,
+  .login-container button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
